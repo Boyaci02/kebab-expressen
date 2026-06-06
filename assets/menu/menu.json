@@ -1,0 +1,244 @@
+{
+  "Kebab": [
+    {
+      "name": "Kebab med Pommes",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med kebab, pommes, sallad och kebabsås",
+      "image": "assets/menu/kebab-med-pommes.jpg"
+    },
+    {
+      "name": "Kebab med Ris",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med kebab, ris, mixsallad och kebabsås",
+      "image": "assets/menu/kebab-med-ris.jpg"
+    },
+    {
+      "name": "Kebab i Bröd",
+      "price": "129 kr",
+      "desc": "Serveras med kebab och mixsallad.",
+      "image": "assets/menu/kebab-i-br-d.jpg"
+    },
+    {
+      "name": "Kebabrulle",
+      "price": "129 kr",
+      "desc": "Serveras med kebab och mixsallad.",
+      "image": null
+    }
+  ],
+  "Kyckling": [
+    {
+      "name": "Kyckling med Pommes",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med kyckling, pommes, mixsallad och kebabsås",
+      "image": "assets/menu/kycklingrulle.jpg"
+    },
+    {
+      "name": "Kyckling med Ris",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med kyckling, ris, mixsallad och kebabsås",
+      "image": "assets/menu/kycklingrulle.jpg"
+    },
+    {
+      "name": "Kyckling i Bröd",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med kyckling, mixsallad och kebabsås",
+      "image": "assets/menu/kyckling-i-br-d.jpg"
+    },
+    {
+      "name": "Kycklingrulle",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med kyckling, mixsallad och kebabsås",
+      "image": "assets/menu/kycklingrulle.jpg"
+    }
+  ],
+  "Falafel": [
+    {
+      "name": "Falafel med Pommes",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med falafel, pommes, mixsallad och kebabsås",
+      "image": "assets/menu/falafel-med-pommes.jpg"
+    },
+    {
+      "name": "Falafel med Ris",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med falafel, ris, mixsallad och kebabsås",
+      "image": "assets/menu/falafel-med-ris.jpg"
+    },
+    {
+      "name": "Falafel i Bröd",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med falafel och mixsallad",
+      "image": "assets/menu/falafel-med-pommes.jpg"
+    },
+    {
+      "name": "Falafelrulle",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": "Serveras med falafel och mixsallad",
+      "image": "assets/menu/falafelrulle.jpg"
+    }
+  ],
+  "Hawaii": [
+    {
+      "name": "Hawai I Bröd",
+      "price": "123,20 kr",
+      "price_before": "154 kr",
+      "desc": "Serveras med kebab, mixsallad, ananas och kebabsås",
+      "image": "assets/menu/hawai-i-br-d.jpg"
+    },
+    {
+      "name": "Hawaii i Bröd",
+      "price": "134 kr",
+      "price_before": null,
+      "desc": "Serveras med kebab, mixsallad, ananas och kebabsås",
+      "image": "assets/menu/hawai-i-br-d.jpg"
+    },
+    {
+      "name": "Hawairulle",
+      "price": "123,20 kr",
+      "price_before": "154 kr",
+      "desc": "Serveras med kebab, mixsallad, ananas och kebabsås",
+      "image": "assets/menu/hawairulle.jpg"
+    },
+    {
+      "name": "Hawaiirulle",
+      "price": "134 kr",
+      "price_before": null,
+      "desc": "Serveras med kebab, mixsallad, ananas och kebabsås",
+      "image": "assets/menu/hawairulle.jpg"
+    }
+  ],
+  "Sallad": [
+    {
+      "name": "Kycklingsallad",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": null,
+      "image": "assets/menu/kycklingrulle.jpg"
+    },
+    {
+      "name": "Kebabsallad",
+      "price": "129 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Falafelsallad",
+      "price": "129 kr",
+      "desc": "Krispiga falaflar med fräscha grönsaker och smakrik sås och perfekt för en lätt måltid.",
+      "image": null
+    },
+    {
+      "name": "Grekisksallad",
+      "price": "129 kr",
+      "desc": "Serveras med mixsallad.",
+      "image": null
+    }
+  ],
+  "Kombo": [
+    {
+      "name": "Kebab i Bröd +Dryck",
+      "price": "149 kr",
+      "desc": "Serveras med kebab och mixsallad and dryck.",
+      "image": "assets/menu/kebab-i-br-d.jpg"
+    },
+    {
+      "name": "Kebab med Pommes + Dryck",
+      "price": "149 kr",
+      "desc": "Serveras med kebab, pommes frites och mixsallad and dryck.",
+      "image": "assets/menu/kebab-med-pommes.jpg"
+    },
+    {
+      "name": "Kebabrulle + Dryck",
+      "price": "149 kr",
+      "desc": "Serveras med kebab och mixsallad and dryck.",
+      "image": null
+    }
+  ],
+  "Såser & Drycker": [
+    {
+      "name": "Coca-Cola Original Taste 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Coca Cola Zero 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Fanta Orange 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Fanta Exotic 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Sprite 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Sprite Zero 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Bonaqua Citrus 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Bonaqua Naturell 33 cl",
+      "price": "20 kr",
+      "price_before": null,
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Vitlökssås",
+      "price": "20 kr",
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Mild Sås",
+      "price": "20 kr",
+      "desc": null,
+      "image": null
+    },
+    {
+      "name": "Stark Sås",
+      "price": "20 kr",
+      "desc": null,
+      "image": null
+    }
+  ]
+}

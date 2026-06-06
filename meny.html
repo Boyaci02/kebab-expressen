@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menyn — Kebab Expressen Borås</title>
+<meta name="description" content="Hela menyn på Kebab Expressen i Borås. Kebab, kyckling, falafel — med pommes, ris, bröd eller rulle. Plus Hawaii-rätter, sallader, kombomeny, såser och drycker.">
+<meta name="theme-color" content="#F26A00">
+
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kebab Expressen">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:url" content="https://kebabexpressen.se/meny.html">
+<meta property="og:title" content="Menyn — Kebab Expressen Borås">
+<meta property="og:description" content="Hela menyn — kebab, kyckling, falafel med pommes/ris/bröd/rulle. Plus Hawaii, sallader, kombomeny och såser.">
+<meta property="og:image" content="https://kebabexpressen.se/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Menyn — Kebab Expressen Borås">
+<meta name="twitter:description" content="Kebab, kyckling, falafel — i bröd, på tallrik eller som rulle.">
+<meta name="twitter:image" content="https://kebabexpressen.se/assets/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bevan:ital@0;1&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bone:        #F4ECD8;
+    --bone-2:      #ECDFC2;
+    --bone-3:      #DECDA6;
+    --char:        #1F1A16;
+    --char-soft:   #34291F;
+    --saffron:     #F26A00;
+    --saffron-deep:#C45100;
+    --saffron-dark:#A24300;
+    --paprika:     #B32D26;
+    --avocado:     #B5D158;
+    --avocado-deep:#8FAC3A;
+    --white:       #FFFFFF;
+    --mint:        #6B9B6B;
+    --line:        rgba(31,26,22,0.14);
+    --line-strong: rgba(31,26,22,0.32);
+    --font-display:"Bevan", "Ultra", Georgia, serif;
+    --font-body:   "Hanken Grotesk", system-ui, -apple-system, sans-serif;
+    --fs-xs: 12px; --fs-sm: 14px; --fs-md: 17px;
+    --fs-lg:  clamp(18px, 1rem + 0.4vw, 22px);
+    --fs-xl:  clamp(22px, 1.3rem + 0.6vw, 30px);
+    --fs-2xl: clamp(32px, 2rem + 1.4vw, 56px);
+    --fs-3xl: clamp(56px, 4.5rem + 2vw, 120px);
+    --sp-xs: 8px; --sp-sm: 12px; --sp-md: 20px; --sp-lg: 32px;
+    --sp-xl: 48px; --sp-2xl: 80px; --sp-3xl: 128px;
+    --max: 1320px;
+    --gutter: clamp(20px, 4vw, 72px);
+    --nav-h: 68px;
+    --ease-out: cubic-bezier(.2,.6,.2,1);
+    --dur-fast: 200ms;
+    --dur-std: 360ms;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    line-height: 1.55;
+    color: var(--char);
+    background: var(--bone);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 { overflow-wrap: break-word; hyphens: manual; }
+  img, picture, video { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out); }
+  .reveal.is-in { opacity: 1; transform: none; }
+  .reveal--d1 { transition-delay: 80ms; }
+  .reveal--d2 { transition-delay: 160ms; }
+  .reveal--d3 { transition-delay: 240ms; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+  /* Nav */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    height: var(--nav-h); z-index: 50;
+    display: flex; align-items: center;
+    padding-inline: var(--gutter);
+    background: rgba(244,236,216,0.92);
+    backdrop-filter: blur(10px) saturate(140%);
+    -webkit-backdrop-filter: blur(10px) saturate(140%);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav__inner {
+    width: 100%; max-width: var(--max); margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav__mark {
+    font-family: var(--font-display);
+    font-size: 22px; line-height: 1; color: var(--char);
+    letter-spacing: -0.005em;
+  }
+  .nav__mark span { color: var(--saffron-deep); }
+  .nav__links { display: none; gap: 28px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
+  @media (min-width: 760px) { .nav__links { display: flex; } }
+  .nav__links a { color: var(--char-soft); transition: color var(--dur-fast); }
+  .nav__links a:hover, .nav__links a[aria-current="page"] { color: var(--saffron); }
+  .nav__cta {
+    background: var(--saffron);
+    color: var(--white);
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: background var(--dur-fast), transform var(--dur-fast);
+  }
+  .nav__cta:hover { background: var(--saffron-dark); transform: translateY(-1px); }
+
+  /* Page head */
+  .pagehead {
+    padding: calc(var(--nav-h) + var(--sp-2xl)) var(--gutter) var(--sp-xl);
+    background:
+      radial-gradient(ellipse 70% 50% at 80% 20%, rgba(242,106,0,0.10) 0%, transparent 60%),
+      var(--bone);
+  }
+  .pagehead__inner {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-md);
+    align-items: end;
+  }
+  .pagehead__inner > * { min-width: 0; }
+  @media (min-width: 820px) {
+    .pagehead__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: var(--sp-2xl); }
+  }
+  .pagehead__eyebrow {
+    font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase;
+    color: var(--saffron-deep); font-weight: 600;
+    display: inline-flex; align-items: center; gap: 12px;
+    margin-bottom: var(--sp-md);
+  }
+  .pagehead__eyebrow::before {
+    content: ""; width: 28px; height: 2px; background: var(--saffron-deep);
+  }
+  .pagehead__lead {
+    font-size: var(--fs-lg);
+    color: var(--char-soft);
+    max-width: 48ch;
+    margin: 0 0 var(--sp-md);
+    font-style: italic;
+  }
+  .pagehead__ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .pagehead__title {
+    font-family: var(--font-display);
+    font-size: clamp(48px, 9vw, 132px);
+    line-height: 1.0;
+    margin: 0;
+    color: var(--char);
+    letter-spacing: -0.01em;
+    overflow-wrap: break-word;
+    hyphens: manual;
+  }
+  @media (max-width: 640px) {
+    .pagehead__title { font-size: clamp(40px, 11vw, 56px); line-height: 1.05; }
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: transform var(--dur-fast), background var(--dur-fast), color var(--dur-fast);
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .btn--primary { background: var(--saffron); color: var(--white); border-color: var(--saffron); }
+  .btn--primary:hover { background: var(--saffron-dark); border-color: var(--saffron-dark); transform: translateY(-1px); }
+  .btn--dark { background: var(--char); color: var(--white); border-color: var(--char); }
+  .btn--dark:hover { background: var(--char-soft); border-color: var(--char-soft); transform: translateY(-1px); }
+  .btn__arrow { width: 16px; height: 16px; }
+
+  /* Carta */
+  .carta {
+    padding: var(--sp-xl) var(--gutter) var(--sp-3xl);
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+  .carta__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--sp-2xl);
+  }
+  @media (min-width: 920px) {
+    .carta__grid { grid-template-columns: 1fr 1fr; gap: var(--sp-xl) var(--sp-2xl); }
+  }
+  .carta__cat-title {
+    font-family: var(--font-display);
+    font-size: 30px;
+    color: var(--char);
+    margin: 0 0 var(--sp-md);
+    line-height: 1.05;
+    display: flex; align-items: baseline; gap: 16px;
+    flex-wrap: wrap;
+    letter-spacing: -0.01em;
+  }
+  .carta__cat-title small {
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--saffron-deep);
+    font-style: normal;
+    font-weight: 500;
+  }
+  .carta__list { list-style: none; margin: 0; padding: 0; }
+  .carta__row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px dashed var(--line);
+    align-items: baseline;
+  }
+  .carta__row:last-child { border-bottom: none; }
+  .carta__row-name {
+    font-family: var(--font-display);
+    font-size: 17px;
+    letter-spacing: -0.005em;
+    line-height: 1;
+    color: var(--char);
+  }
+  .carta__row-desc {
+    grid-column: 1 / 2;
+    font-size: 13.5px;
+    color: var(--char-soft);
+    font-style: italic;
+    margin-top: 4px;
+    line-height: 1.45;
+  }
+  .carta__row-price {
+    font-family: var(--font-display);
+    font-size: 18px;
+    color: var(--paprika);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .carta__row-was {
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: var(--char-soft);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .carta__row-desc em { color: var(--saffron-deep); font-style: italic; }
+
+  /* Order strip (bottom) */
+  .strip {
+    padding: var(--sp-xl) var(--gutter);
+    background: var(--char);
+    color: var(--bone);
+  }
+  .strip__inner {
+    max-width: var(--max); margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--sp-md) var(--sp-2xl);
+    align-items: center;
+  }
+  @media (min-width: 720px) {
+    .strip__inner { grid-template-columns: 1fr auto; }
+  }
+  .strip__title {
+    font-family: var(--font-display);
+    font-size: clamp(20px, 2.5vw, 30px);
+    margin: 0;
+    line-height: 1.1;
+    max-width: 28ch;
+    letter-spacing: -0.01em;
+  }
+  .strip__title em { color: var(--saffron); font-style: normal; }
+
+  /* Footer (shared) — bigger type + mobile-centered + SynsNu credit */
+  .footer {
+    padding: var(--sp-2xl) var(--gutter) var(--sp-md);
+    background: var(--char);
+    color: rgba(244,236,216,0.85);
+    border-top: 4px solid var(--saffron);
+  }
+  .footer__inner {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: var(--sp-xl);
+  }
+  @media (max-width: 820px) {
+    .footer { text-align: center; }
+    .footer__inner { grid-template-columns: 1fr 1fr; gap: var(--sp-lg); }
+    .footer__col { align-items: center; }
+    .footer__tag { margin-inline: auto; }
+  }
+  @media (max-width: 480px) { .footer__inner { grid-template-columns: 1fr; } }
+  .footer__col { display: flex; flex-direction: column; gap: 12px; }
+  .footer__col--brand { gap: var(--sp-md); }
+  .footer__mark {
+    font-family: var(--font-display);
+    font-size: 28px;
+    color: var(--bone);
+    line-height: 1;
+  }
+  .footer__mark span { color: var(--saffron); }
+  .footer__tag {
+    font-size: 16px;
+    line-height: 1.55;
+    color: rgba(244,236,216,0.65);
+    margin: 0;
+    max-width: 34ch;
+  }
+  .footer__h {
+    font-family: var(--font-display);
+    font-size: 16px;
+    color: var(--saffron);
+    margin: 0 0 6px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .footer__col p,
+  .footer__col a {
+    font-size: 16px;
+    line-height: 1.55;
+    color: rgba(244,236,216,0.82);
+    transition: color var(--dur-fast);
+  }
+  .footer__col a:hover { color: var(--saffron); }
+  .footer__col p { margin: 0; }
+  .footer__addr {
+    display: inline-block;
+    line-height: 1.55;
+    color: rgba(244,236,216,0.7);
+    transition: color var(--dur-fast);
+  }
+  .footer__addr:hover { color: var(--saffron); }
+  .footer__socials { display: flex; gap: 12px; margin-bottom: 6px; }
+  @media (max-width: 820px) { .footer__socials { justify-content: center; } }
+  .footer__socials a {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(244,236,216,0.08);
+    border-radius: 50%;
+    color: rgba(244,236,216,0.82);
+    transition: background var(--dur-fast), color var(--dur-fast), transform var(--dur-fast);
+  }
+  .footer__socials a:hover { background: var(--saffron); color: var(--white); transform: translateY(-2px); }
+  .footer__socials .socicon { width: 20px; height: 20px; color: currentColor; }
+  .footer__bottom {
+    max-width: var(--max);
+    margin: var(--sp-xl) auto 0;
+    padding-top: var(--sp-md);
+    border-top: 1px solid rgba(244,236,216,0.10);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--sp-sm) var(--sp-md);
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: rgba(244,236,216,0.55);
+    letter-spacing: 0.04em;
+  }
+  .footer__hours { font-variant-numeric: tabular-nums; }
+  .footer__powered {
+    color: rgba(244,236,216,0.55);
+    transition: color var(--dur-fast);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .footer__powered:hover { color: var(--saffron); }
+  .footer__powered strong { color: rgba(244,236,216,0.82); font-weight: 500; }
+  @media (max-width: 820px) {
+    .footer__bottom {
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      gap: var(--sp-xs);
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ─────────── NAV ─────────── -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__mark">Kebab <span>Expressen</span></a>
+      <div class="nav__links">
+        <a href="index.html#idag">Idag</a>
+        <a href="meny.html" aria-current="page">Meny</a>
+        <a href="index.html#om">Om oss</a>
+        <a href="index.html#footer">Hitta hit</a>
+      </div>
+      <a href="bestall.html" class="nav__cta">Beställ</a>
+    </div>
+  </nav>
+
+  <!-- ─────────── PAGE HEAD ─────────── -->
+  <header class="pagehead">
+    <div class="pagehead__inner">
+      <div class="reveal">
+        <span class="pagehead__eyebrow">Hela menyn</span>
+        <p class="pagehead__lead">Allt i bröd, på tallrik, som rulle eller med ris. Priserna är från Foodora och UberEats — det är vad det är.</p>
+        <div class="pagehead__ctas">
+          <a href="bestall.html" class="btn btn--primary">
+            Beställ nu
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="index.html#footer" class="btn btn--dark">Hitta hit</a>
+        </div>
+      </div>
+      <div class="reveal reveal--d1">
+        <h1 class="pagehead__title">Allt vi gör.</h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─────────── CARTA ─────────── -->
+  <section class="carta">
+    <div class="carta__grid">
+
+      <div class="reveal">
+        <h2 class="carta__cat-title">Kebab <small>· Med pommes, ris, bröd eller rulle</small></h2>
+        <ul class="carta__list">
+          <li class="carta__row">
+            <span class="carta__row-name">Kebab med Pommes</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kebab, pommes, sallad och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kebab med Ris</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kebab, ris, mixsallad och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kebab i Bröd</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kebab och mixsallad.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kebabrulle</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kebab och mixsallad.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reveal reveal--d1">
+        <h2 class="carta__cat-title">Kyckling <small>· Marinerad &amp; grillad</small></h2>
+        <ul class="carta__list">
+          <li class="carta__row">
+            <span class="carta__row-name">Kyckling med Pommes</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kyckling, pommes, mixsallad och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kyckling med Ris</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kyckling, ris, mixsallad och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kyckling i Bröd</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kyckling, mixsallad och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kycklingrulle</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med kyckling, mixsallad och kebabsås.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reveal">
+        <h2 class="carta__cat-title">Falafel <small>· Hemgjord, krispig</small></h2>
+        <ul class="carta__list">
+          <li class="carta__row">
+            <span class="carta__row-name">Falafel med Pommes</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med falafel, pommes, mixsallad och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Falafel med Ris</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med falafel, ris, mixsallad och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Falafel i Bröd</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med falafel och mixsallad.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Falafelrulle</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Serveras med falafel och mixsallad.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reveal reveal--d1">
+        <h2 class="carta__cat-title">Hawaii <small>· Med ananas</small></h2>
+        <ul class="carta__list">
+          <li class="carta__row">
+            <span class="carta__row-name">Hawairulle</span>
+            <span class="carta__row-price">123,20 kr <small class="carta__row-was">/154 kr</small></span>
+            <span class="carta__row-desc">Serveras med kebab, mixsallad, ananas och kebabsås. <em>Erbjudande på Foodora.</em></span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Hawai i Bröd</span>
+            <span class="carta__row-price">123,20 kr <small class="carta__row-was">/154 kr</small></span>
+            <span class="carta__row-desc">Serveras med kebab, mixsallad, ananas och kebabsås. <em>Erbjudande på Foodora.</em></span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Hawaii i Bröd</span>
+            <span class="carta__row-price">134 kr</span>
+            <span class="carta__row-desc">Serveras med kebab, mixsallad, ananas och kebabsås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Hawaiirulle</span>
+            <span class="carta__row-price">134 kr</span>
+            <span class="carta__row-desc">Serveras med kebab, mixsallad, ananas och kebabsås.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reveal">
+        <h2 class="carta__cat-title">Sallader <small>· Som huvudrätt</small></h2>
+        <ul class="carta__list">
+          <li class="carta__row">
+            <span class="carta__row-name">Kebabsallad</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Fräsch sallad med kebab, grönsaker och sås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kycklingsallad</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Fräsch sallad med kyckling, grönsaker och dressing.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Falafelsallad</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Krispiga falafler med fräscha grönsaker och sås.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Grekisksallad</span>
+            <span class="carta__row-price">129 kr</span>
+            <span class="carta__row-desc">Mixsallad med klassisk grekisk dressing.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reveal reveal--d1">
+        <h2 class="carta__cat-title">Kombo &amp; tillägg <small>· Mat + dryck + sås</small></h2>
+        <ul class="carta__list">
+          <li class="carta__row">
+            <span class="carta__row-name">Kebab i Bröd + Dryck</span>
+            <span class="carta__row-price">149 kr</span>
+            <span class="carta__row-desc">Kombomeny — kebab, mixsallad och dryck.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kebab med Pommes + Dryck</span>
+            <span class="carta__row-price">149 kr</span>
+            <span class="carta__row-desc">Kombomeny — kebab, pommes, mixsallad och dryck.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Kebabrulle + Dryck</span>
+            <span class="carta__row-price">149 kr</span>
+            <span class="carta__row-desc">Kombomeny — kebabrulle och dryck.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Vitlökssås · Mild sås · Stark sås</span>
+            <span class="carta__row-price">20 kr <small class="carta__row-was">/st</small></span>
+            <span class="carta__row-desc">Extra såser à 20 kr. Tre att välja på.</span>
+          </li>
+          <li class="carta__row">
+            <span class="carta__row-name">Coca-Cola · Fanta · Sprite · Bonaqua</span>
+            <span class="carta__row-price">20 kr</span>
+            <span class="carta__row-desc">33 cl — original, zero, exotic, citrus, naturell.</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─────────── ORDER STRIP ─────────── -->
+  <section class="strip">
+    <div class="strip__inner">
+      <h2 class="strip__title">Klar att beställa? <em>Tre sätt — samma kebab.</em></h2>
+      <a href="bestall.html" class="btn btn--primary">
+        Beställ nu
+        <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ─────────── FOOTER ─────────── -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__col footer__col--brand">
+        <span class="footer__mark">Kebab <span>Expressen</span></span>
+        <p class="footer__tag">Snabb mat utan kompromisser. Kebab, kyckling och falafel mitt på Torget i Borås — sedan 2024.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Hitta hit</h3>
+        <a href="https://maps.google.com/?q=Torggatan+31+Borås" target="_blank" rel="noopener" class="footer__addr">Torggatan 31<br>503 30 Borås</a>
+        <a href="tel:+46760056731">0760-056 731</a>
+        <a href="https://maps.google.com/?q=Torggatan+31+Borås" target="_blank" rel="noopener">Visa på karta →</a>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Beställ</h3>
+        <a href="https://www.foodora.se/restaurant/qitg/kebab-expressen" target="_blank" rel="noopener">Foodora</a>
+        <a href="https://www.ubereats.com/se/store/kebab-expressen-boras/R3t-X2Q8WECnvtCTwlMraQ" target="_blank" rel="noopener">UberEats</a>
+        <a href="tel:+46760056731">Ring &amp; hämta</a>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Följ oss</h3>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/kebab.expressen/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg class="socicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://www.tiktok.com/@kebab.expressen" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg class="socicon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.6 5.82A4.27 4.27 0 0 1 14.95 3h-2.93v12.36c0 1.5-1.22 2.71-2.72 2.71a2.72 2.72 0 0 1-2.72-2.71 2.72 2.72 0 0 1 2.72-2.72c.3 0 .59.05.86.14V9.79a5.79 5.79 0 0 0-.86-.07 5.86 5.86 0 0 0-5.86 5.86A5.86 5.86 0 0 0 9.3 21.43a5.86 5.86 0 0 0 5.86-5.86V9.6a7.16 7.16 0 0 0 4.18 1.34V8.01a4.27 4.27 0 0 1-2.74-2.19z"/>
+            </svg>
+          </a>
+        </div>
+        <a href="https://www.instagram.com/kebab.expressen/" target="_blank" rel="noopener">@kebab.expressen</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 · Kebab Expressen · Sedan 2024</span>
+      <span class="footer__hours">Mån–Tor 11–21:45 · Fre–Lör 11–23:59 · Sön 12–21:45</span>
+      <a class="footer__powered" href="https://www.synsnumedia.se/" target="_blank" rel="noopener">Powered by <strong>SynsNu</strong></a>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      if (!('IntersectionObserver' in window)) {
+        document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('is-in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -5% 0px', threshold: 0.05 });
+      document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>

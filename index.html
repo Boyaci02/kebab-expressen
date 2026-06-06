@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kebab Expressen — Borås · Torggatan 31</title>
+<meta name="description" content="Kebab, kyckling & falafel — i bröd, på tallrik eller som rulle. Snabb avhämtning vid Torggatan 31 i centrala Borås. Beställ via Foodora, UberEats eller ring direkt.">
+<meta name="theme-color" content="#F26A00">
+
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kebab Expressen">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:url" content="https://kebabexpressen.se/">
+<meta property="og:title" content="Kebab Expressen — Borås · Torggatan 31">
+<meta property="og:description" content="Kebab, kyckling & falafel mitt på Torget i Borås. Snabbt grillat, serverat innan din kompis hinner välja sås.">
+<meta property="og:image" content="https://kebabexpressen.se/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kebab Expressen — Borås · Torggatan 31. Kebab serveras färskt.">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kebab Expressen — Borås">
+<meta name="twitter:description" content="Kebab, kyckling & falafel mitt på Torget i Borås. Snabbt grillat.">
+<meta name="twitter:image" content="https://kebabexpressen.se/assets/og-image.jpg">
+
+<!-- JSON-LD: Restaurant schema for Google rich results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Kebab Expressen",
+  "description": "Kebab, kyckling och falafel mitt på Torget i Borås. Färskt grillat och snabbt serverat.",
+  "url": "https://kebabexpressen.se/",
+  "image": "https://kebabexpressen.se/assets/og-image.jpg",
+  "telephone": "+46760056731",
+  "servesCuisine": ["Mellanöstern", "Kebab", "Falafel"],
+  "priceRange": "$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Torggatan 31",
+    "postalCode": "503 30",
+    "addressLocality": "Borås",
+    "addressCountry": "SE"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "11:00", "closes": "21:45" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "11:00", "closes": "23:59" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "21:45" }
+  ],
+  "hasMenu": "https://kebabexpressen.se/meny.html",
+  "acceptsReservations": false,
+  "sameAs": [
+    "https://www.instagram.com/kebab.expressen/",
+    "https://www.tiktok.com/@kebab.expressen",
+    "https://www.foodora.se/restaurant/qitg/kebab-expressen",
+    "https://www.ubereats.com/se/store/kebab-expressen-boras/R3t-X2Q8WECnvtCTwlMraQ"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bevan:ital@0;1&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  /* ────────────────────────────────────────────────────────────
+     TOKENS
+     ──────────────────────────────────────────────────────────── */
+  :root {
+    /* Palette — warm street-grill register */
+    --bone:        #F4ECD8;     /* pita bread surface */
+    --bone-2:      #ECDFC2;     /* elevated cream */
+    --bone-3:      #DECDA6;
+    --char:        #1F1A16;     /* grill char / ink */
+    --char-soft:   #34291F;
+    --saffron:     #F26A00;     /* primary accent — brand orange (matches logo) */
+    --saffron-deep:#C45100;     /* deeper orange for type on light */
+    --saffron-dark:#A24300;     /* hover state on orange */
+    --paprika:     #B32D26;     /* logo-red — used sparingly for hot moments */
+    --avocado:     #B5D158;     /* fresh avocado — secondary CTA */
+    --avocado-deep:#8FAC3A;     /* hover state on avocado */
+    --white:       #FFFFFF;     /* true white for button labels */
+    --mint:        #6B9B6B;     /* fresh herb */
+    --line:        rgba(31,26,22,0.14);
+    --line-strong: rgba(31,26,22,0.32);
+
+    /* Type */
+    --font-display: "Bevan", "Ultra", Georgia, serif;
+    --font-body:    "Hanken Grotesk", system-ui, -apple-system, sans-serif;
+
+    --fs-xs:  clamp(11px, 0.72rem, 12px);
+    --fs-sm:  clamp(13px, 0.84rem + 0.1vw, 14px);
+    --fs-md:  17px;
+    --fs-lg:  clamp(18px, 1rem + 0.4vw, 22px);
+    --fs-xl:  clamp(22px, 1.3rem + 0.6vw, 30px);
+    --fs-2xl: clamp(32px, 2rem + 1.4vw, 56px);
+    --fs-3xl: clamp(40px, 3rem + 2vw, 88px);
+    --fs-hero:clamp(56px, 8vw, 140px);
+
+    /* Spacing — Fibonacci-ish 4pt scale */
+    --sp-2xs: 4px;
+    --sp-xs:  8px;
+    --sp-sm:  12px;
+    --sp-md:  20px;
+    --sp-lg:  32px;
+    --sp-xl:  48px;
+    --sp-2xl: 80px;
+    --sp-3xl: 128px;
+
+    --max:    1320px;
+    --gutter: clamp(20px, 4vw, 72px);
+    --nav-h:  68px;
+
+    --ease-out: cubic-bezier(.2,.6,.2,1);
+    --dur-fast: 200ms;
+    --dur-std:  360ms;
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     RESET + BASE
+     ──────────────────────────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    line-height: 1.55;
+    color: var(--char);
+    background: var(--bone);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  /* Prevent grid children from forcing horizontal overflow via long words */
+  h1, h2, h3, h4 { overflow-wrap: break-word; hyphens: manual; }
+  img, picture, video { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; }
+
+  /* Display family — rounded, chunky, warm */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.005em;
+    line-height: 0.92;
+  }
+
+  .wrap { max-width: var(--max); margin: 0 auto; padding-inline: var(--gutter); }
+
+  /* Reveal — emil-anim style: short, ease-out, transform + opacity only */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out); }
+  .reveal.is-in { opacity: 1; transform: none; }
+  .reveal--d1 { transition-delay: 80ms; }
+  .reveal--d2 { transition-delay: 160ms; }
+  .reveal--d3 { transition-delay: 240ms; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     NAV
+     ──────────────────────────────────────────────────────────── */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    height: var(--nav-h);
+    z-index: 50;
+    display: flex; align-items: center;
+    padding-inline: var(--gutter);
+    background: transparent;
+    transition: background var(--dur-std) var(--ease-out), backdrop-filter var(--dur-std);
+  }
+  .nav.is-scrolled {
+    background: rgba(244,236,216,0.92);
+    backdrop-filter: blur(10px) saturate(140%);
+    -webkit-backdrop-filter: blur(10px) saturate(140%);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav__inner {
+    width: 100%; max-width: var(--max); margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav__mark {
+    font-family: var(--font-display);
+    font-size: 22px; line-height: 1; color: var(--char);
+    letter-spacing: -0.01em;
+  }
+  .nav__mark span { color: var(--saffron-deep); }
+  .nav__links { display: none; gap: 28px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
+  @media (min-width: 760px) { .nav__links { display: flex; } }
+  .nav__links a { color: var(--char-soft); transition: color var(--dur-fast); }
+  .nav__links a:hover { color: var(--paprika); }
+  .nav__cta {
+    background: var(--saffron);
+    color: var(--white);
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: background var(--dur-fast), transform var(--dur-fast);
+  }
+  .nav__cta:hover { background: var(--saffron-dark); transform: translateY(-1px); }
+
+  /* ────────────────────────────────────────────────────────────
+     HERO — asymmetric massive wordmark + status pill + dish callout
+     ──────────────────────────────────────────────────────────── */
+  .hero {
+    position: relative;
+    padding: calc(var(--nav-h) + var(--sp-2xl)) var(--gutter) var(--sp-2xl);
+    min-height: 92vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: var(--sp-xl);
+    background:
+      radial-gradient(ellipse 80% 40% at 80% 10%, rgba(232,163,61,0.10) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 50% at 0% 100%, rgba(197,65,59,0.08) 0%, transparent 70%),
+      var(--bone);
+  }
+  .hero__top {
+    display: flex; align-items: center; gap: var(--sp-md); flex-wrap: wrap;
+    max-width: var(--max); margin-inline: auto; width: 100%;
+  }
+  .hero__eyebrow {
+    font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase;
+    color: var(--char-soft); font-weight: 500;
+  }
+  .hero__pill {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 8px 16px;
+    background: var(--char);
+    color: var(--bone);
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .hero__pill-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--mint);
+    box-shadow: 0 0 0 0 rgba(107,155,107,0.7);
+    animation: pulse 2.4s infinite var(--ease-out);
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 0 0 0 rgba(107,155,107,0.6); }
+    50%     { box-shadow: 0 0 0 6px rgba(107,155,107,0); }
+  }
+
+  .hero__body {
+    max-width: var(--max); margin-inline: auto; width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-xl);
+    align-items: center;
+  }
+  @media (min-width: 920px) {
+    .hero__body { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--sp-2xl); }
+  }
+  .hero__left {
+    display: flex; flex-direction: column; gap: var(--sp-md);
+    min-width: 0;
+  }
+  .hero__mark {
+    font-family: var(--font-display);
+    font-size: clamp(44px, 8vw, 104px);
+    line-height: 1.0;
+    color: var(--char);
+    margin: 0 0 var(--sp-xs);
+    letter-spacing: -0.015em;
+    overflow-wrap: break-word;
+    hyphens: manual;
+  }
+  .hero__mark span { color: var(--saffron-deep); display: block; }
+  .hero__tag {
+    font-family: var(--font-body);
+    font-size: var(--fs-lg);
+    line-height: 1.45;
+    color: var(--char-soft);
+    margin: 0;
+    max-width: 38ch;
+    font-weight: 400;
+  }
+  .hero__photo {
+    margin: 0;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 18px;
+    background: var(--bone-2);
+    box-shadow:
+      0 20px 60px rgba(31,26,22,0.20),
+      0 4px 14px rgba(31,26,22,0.10);
+    transform: rotate(-1.2deg);
+    transition: transform var(--dur-std) var(--ease-out);
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .hero__photo:hover { transform: rotate(0deg) scale(1.01); }
+  .hero__photo img,
+  .hero__photo video {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  @media (max-width: 640px) {
+    .hero__photo { aspect-ratio: 4 / 5; transform: none; }
+  }
+  .hero__ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: transform var(--dur-fast), background var(--dur-fast), color var(--dur-fast);
+    border: 1px solid transparent;
+    cursor: pointer;
+  }
+  .btn--primary {
+    background: var(--saffron);
+    color: var(--white);
+    border-color: var(--saffron);
+    font-weight: 600;
+  }
+  .btn--primary:hover { background: var(--saffron-dark); color: var(--white); border-color: var(--saffron-dark); transform: translateY(-1px); }
+  .btn--ghost {
+    /* Kept name for back-compat — now also orange but inverted hover for hierarchy. */
+    background: var(--saffron);
+    color: var(--white);
+    border-color: var(--saffron);
+    font-weight: 600;
+  }
+  .btn--ghost:hover { background: var(--saffron-dark); color: var(--white); border-color: var(--saffron-dark); transform: translateY(-1px); }
+  .btn--dark {
+    background: var(--char);
+    color: var(--white);
+    border-color: var(--char);
+    font-weight: 600;
+  }
+  .btn--dark:hover { background: var(--char-soft); color: var(--white); border-color: var(--char-soft); transform: translateY(-1px); }
+  /* On dark backgrounds the dark button auto-inverts to a cream pill */
+  .idag .btn--dark {
+    background: var(--bone);
+    color: var(--char);
+    border-color: var(--bone);
+  }
+  .idag .btn--dark:hover { background: var(--bone-2); color: var(--char); border-color: var(--bone-2); transform: translateY(-1px); }
+  .btn__arrow { width: 16px; height: 16px; }
+
+  .hero__bottom {
+    max-width: var(--max); margin-inline: auto; width: 100%;
+    display: flex; flex-wrap: wrap; gap: var(--sp-xl) var(--sp-2xl);
+    padding-top: var(--sp-xl);
+    border-top: 1px solid var(--line);
+  }
+  .hero__fact {
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .hero__fact-label {
+    font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
+    color: var(--char-soft);
+  }
+  .hero__fact-value {
+    font-family: var(--font-display);
+    font-size: 24px;
+    color: var(--char);
+    line-height: 1;
+  }
+  .hero__fact-value small {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-style: italic;
+    color: var(--char-soft);
+    font-weight: 400;
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     SECTION HELPERS
+     ──────────────────────────────────────────────────────────── */
+  section { padding-block: var(--sp-3xl); }
+  .section__head {
+    display: grid;
+    gap: var(--sp-md);
+    margin-bottom: var(--sp-2xl);
+  }
+  @media (min-width: 820px) {
+    .section__head { grid-template-columns: auto 1fr; align-items: end; gap: var(--sp-2xl); }
+  }
+  .eyebrow {
+    font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase;
+    color: var(--saffron-deep); font-weight: 500;
+    display: inline-flex; align-items: center; gap: 12px;
+  }
+  .eyebrow::before {
+    content: ""; width: 24px; height: 2px; background: var(--saffron-deep);
+  }
+  .section__title {
+    font-family: var(--font-display);
+    font-size: var(--fs-3xl);
+    line-height: 1.0;
+    margin: 0;
+    color: var(--char);
+    max-width: 14ch;
+    overflow-wrap: break-word;
+    hyphens: manual;
+    letter-spacing: -0.01em;
+  }
+  @media (max-width: 640px) {
+    .section__title { font-size: clamp(40px, 11vw, 56px); line-height: 1.05; }
+  }
+  .section__lead {
+    font-size: var(--fs-lg);
+    color: var(--char-soft);
+    max-width: 44ch;
+    margin: 0;
+    font-style: italic;
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     IDAG — today's specials horizontal scroll
+     ──────────────────────────────────────────────────────────── */
+  .idag { background: var(--char); color: var(--bone); }
+  .idag .section__title { color: var(--bone); }
+  .idag .eyebrow { color: var(--saffron); }
+  .idag .eyebrow::before { background: var(--saffron); }
+  .idag .section__lead { color: rgba(244,236,216,0.72); }
+
+  /* IDAG head layout — restructured so the left column carries CTAs instead of dead space */
+  .idag__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-md);
+    margin-bottom: var(--sp-2xl);
+    align-items: end;
+  }
+  @media (min-width: 820px) {
+    .idag__head {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: var(--sp-2xl);
+    }
+  }
+  .idag__head-left,
+  .idag__head-right {
+    min-width: 0;
+  }
+  .idag__head-left {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-md);
+  }
+  .idag__head-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: var(--sp-md);
+  }
+  .idag__head-right {
+    display: flex;
+    flex-direction: column;
+  }
+  .idag__head-right .section__title {
+    text-align: left;
+    margin: 0;
+    max-width: none;
+  }
+
+  .idag__rail {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--sp-md);
+  }
+  /* Mobile: break out of wrap gutter, scroll horizontally with snap, hide scrollbar */
+  @media (max-width: 920px) {
+    .idag__rail {
+      display: flex;
+      grid-template-columns: none;
+      gap: var(--sp-md);
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--gutter);
+      padding-block: 6px var(--sp-md);
+      padding-inline: var(--gutter);
+      margin-inline: calc(var(--gutter) * -1);
+      width: calc(100% + var(--gutter) * 2);
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .idag__rail::-webkit-scrollbar { display: none; }
+    .idag__card {
+      flex: 0 0 78vw;
+      max-width: 320px;
+      min-width: 240px;
+      scroll-snap-align: start;
+    }
+  }
+
+  .idag__card {
+    background: var(--char-soft);
+    border: 1px solid rgba(244,236,216,0.10);
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+    position: relative;
+    transition: transform var(--dur-std) var(--ease-out), border-color var(--dur-std);
+  }
+  .idag__card:hover { transform: translateY(-4px); border-color: var(--saffron); }
+  .idag__num {
+    position: absolute; top: 14px; right: 16px; z-index: 2;
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--saffron);
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+  .idag__photo {
+    margin: 0;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--char);
+  }
+  .idag__photo img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 500ms var(--ease-out);
+  }
+  .idag__card:hover .idag__photo img { transform: scale(1.04); }
+  .idag__card > :where(.idag__name, .idag__desc, .idag__price) {
+    padding-inline: var(--sp-lg);
+  }
+  .idag__card > .idag__name { margin-top: var(--sp-md); }
+  .idag__card > .idag__price { margin-bottom: var(--sp-md); }
+  .idag__card > .idag__desc { margin: 8px 0 var(--sp-md); flex: 1; }
+  .idag__name {
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--bone);
+    line-height: 1.05;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+  .idag__desc {
+    font-size: 14px;
+    color: rgba(244,236,216,0.72);
+    line-height: 1.5;
+    margin: 0;
+  }
+  .idag__price {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 12px;
+    padding-top: var(--sp-md);
+    border-top: 1px dashed rgba(244,236,216,0.18);
+    font-family: var(--font-display);
+    color: var(--saffron);
+    font-size: 22px;
+  }
+  .idag__price-old {
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: rgba(244,236,216,0.4);
+    text-decoration: line-through;
+    font-style: italic;
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     CARTA — full menu by category
+     ──────────────────────────────────────────────────────────── */
+  .carta__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--sp-2xl);
+  }
+  @media (min-width: 920px) {
+    .carta__grid { grid-template-columns: 1fr 1fr; gap: var(--sp-xl) var(--sp-2xl); }
+  }
+  .carta__cat-title {
+    font-family: var(--font-display);
+    font-size: 36px;
+    color: var(--char);
+    margin: 0 0 var(--sp-md);
+    line-height: 1;
+    display: flex; align-items: baseline; gap: 16px;
+  }
+  .carta__cat-title small {
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--saffron-deep);
+    font-style: normal;
+  }
+
+  .carta__list { list-style: none; margin: 0; padding: 0; }
+  .carta__row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--line);
+    align-items: baseline;
+  }
+  .carta__row:last-child { border-bottom: none; }
+  .carta__row-name {
+    font-family: var(--font-display);
+    font-size: 19px;
+    line-height: 1;
+    color: var(--char);
+  }
+  .carta__row-desc {
+    grid-column: 1 / 2;
+    font-size: 13.5px;
+    color: var(--char-soft);
+    font-style: italic;
+    margin-top: 4px;
+    line-height: 1.45;
+  }
+  .carta__row-price {
+    font-family: var(--font-display);
+    font-size: 18px;
+    color: var(--paprika);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .carta__row-price--from {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--char-soft);
+    font-family: var(--font-body);
+    font-style: italic;
+    margin-right: 4px;
+  }
+  .carta__row-was {
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: var(--char-soft);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .carta__row-desc em { color: var(--saffron-deep); font-style: italic; }
+
+  /* ────────────────────────────────────────────────────────────
+     OM — story strip
+     ──────────────────────────────────────────────────────────── */
+  .om {
+    background:
+      radial-gradient(ellipse 60% 70% at 20% 80%, rgba(197,65,59,0.07) 0%, transparent 60%),
+      var(--bone-2);
+  }
+  .om__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--sp-xl);
+    align-items: center;
+  }
+  @media (min-width: 820px) {
+    .om__grid { grid-template-columns: 1fr 1.3fr; gap: var(--sp-2xl); }
+  }
+  .om__photo {
+    margin: 0;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 18px;
+    background: var(--char);
+    box-shadow: 0 16px 40px rgba(31,26,22,0.20);
+    position: relative;
+  }
+  .om__photo img,
+  .om__photo video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .om__photo::after {
+    /* subtle vignette so video reads against the warm bg */
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 60%, rgba(31,26,22,0.18) 100%);
+    pointer-events: none;
+  }
+  .om__copy h2 {
+    font-family: var(--font-display);
+    font-size: var(--fs-2xl);
+    line-height: 1.05;
+    color: var(--char);
+    margin: 0 0 var(--sp-md);
+    max-width: 20ch;
+    letter-spacing: -0.01em;
+  }
+  .om__copy h2 em { font-style: normal; color: var(--saffron-deep); }
+  .om__copy p {
+    font-size: var(--fs-lg);
+    color: var(--char-soft);
+    line-height: 1.55;
+    margin: 0 0 var(--sp-md);
+    max-width: 52ch;
+  }
+
+  /* Editorial principle list — replaces basic stat tiles */
+  .om__principles {
+    margin-top: var(--sp-lg);
+    border-top: 1px solid var(--line);
+  }
+  .om__principle {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: var(--sp-md);
+    align-items: start;
+    padding: var(--sp-md) 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .om__principle:last-child { border-bottom: none; }
+  .om__principle-n {
+    font-family: var(--font-display);
+    font-size: 36px;
+    color: var(--saffron);
+    line-height: 0.9;
+    letter-spacing: 0;
+  }
+  .om__principle-body h3 {
+    font-family: var(--font-display);
+    font-size: 19px;
+    color: var(--char);
+    margin: 0 0 6px;
+    line-height: 1.15;
+    letter-spacing: -0.005em;
+  }
+  .om__principle-body p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: var(--char-soft);
+    max-width: 48ch;
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     BESÖK — visit / hours / map
+     ──────────────────────────────────────────────────────────── */
+  .besok {
+    background: var(--char);
+    color: var(--bone);
+  }
+  .besok .section__title,
+  .besok h3 { color: var(--bone); }
+  .besok .eyebrow { color: var(--saffron); }
+  .besok .eyebrow::before { background: var(--saffron); }
+  .besok .section__lead { color: rgba(244,236,216,0.72); }
+
+  .besok__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--sp-xl);
+  }
+  @media (min-width: 820px) {
+    .besok__grid { grid-template-columns: 1fr 1fr; gap: var(--sp-2xl); }
+  }
+  .besok__col h3 {
+    font-family: var(--font-display);
+    font-size: 28px;
+    margin: 0 0 var(--sp-md);
+    line-height: 1;
+  }
+  .besok__addr {
+    font-size: var(--fs-lg);
+    line-height: 1.5;
+    color: rgba(244,236,216,0.85);
+    margin: 0 0 var(--sp-md);
+  }
+  .besok__addr strong { color: var(--bone); font-weight: 500; }
+
+  .besok__hours {
+    list-style: none; margin: 0; padding: 0;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 28px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+  .besok__hours dt {
+    color: rgba(244,236,216,0.7);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .besok__hours dd { margin: 0; color: var(--bone); }
+  .besok__hours .closed { color: rgba(244,236,216,0.4); font-style: italic; }
+
+  .besok__contact {
+    margin-top: var(--sp-lg);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .besok__contact a {
+    color: var(--saffron);
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 1px;
+    transition: color var(--dur-fast);
+    align-self: flex-start;
+  }
+  .besok__contact a:hover { color: var(--paprika); }
+
+  .besok__socials {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .besok__socials a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--bone);
+    font-size: 15px;
+    transition: color var(--dur-fast), transform var(--dur-fast);
+  }
+  .besok__socials a:hover { color: var(--saffron); transform: translateX(3px); }
+  .socicon {
+    width: 22px; height: 22px;
+    color: var(--saffron);
+    flex-shrink: 0;
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     FOOTER — 4-column grid with bottom bar, bigger type
+     ──────────────────────────────────────────────────────────── */
+  .footer {
+    padding: var(--sp-2xl) var(--gutter) var(--sp-md);
+    background: var(--char);
+    color: rgba(244,236,216,0.85);
+    border-top: 4px solid var(--saffron);
+  }
+  .footer__inner {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: var(--sp-xl);
+  }
+  @media (max-width: 820px) {
+    .footer { text-align: center; }
+    .footer__inner { grid-template-columns: 1fr 1fr; gap: var(--sp-lg); }
+    .footer__col { align-items: center; }
+    .footer__tag { margin-inline: auto; }
+  }
+  @media (max-width: 480px) {
+    .footer__inner { grid-template-columns: 1fr; }
+  }
+  .footer__col { display: flex; flex-direction: column; gap: 12px; }
+  .footer__col--brand { gap: var(--sp-md); }
+  .footer__mark {
+    font-family: var(--font-display);
+    font-size: 28px;
+    color: var(--bone);
+    line-height: 1;
+  }
+  .footer__mark span { color: var(--saffron); }
+  .footer__tag {
+    font-size: 16px;
+    line-height: 1.55;
+    color: rgba(244,236,216,0.65);
+    margin: 0;
+    max-width: 34ch;
+  }
+  .footer__h {
+    font-family: var(--font-display);
+    font-size: 16px;
+    color: var(--saffron);
+    margin: 0 0 6px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .footer__col p,
+  .footer__col a {
+    font-size: 16px;
+    line-height: 1.55;
+    color: rgba(244,236,216,0.82);
+    transition: color var(--dur-fast);
+  }
+  .footer__col a:hover { color: var(--saffron); }
+  .footer__col p { margin: 0; }
+  .footer__addr {
+    display: inline-block;
+    line-height: 1.55;
+    color: rgba(244,236,216,0.7);
+    transition: color var(--dur-fast);
+  }
+  .footer__addr:hover { color: var(--saffron); }
+  .footer__socials {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 6px;
+  }
+  @media (max-width: 820px) { .footer__socials { justify-content: center; } }
+  .footer__socials a {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(244,236,216,0.08);
+    border-radius: 50%;
+    color: rgba(244,236,216,0.82);
+    transition: background var(--dur-fast), color var(--dur-fast), transform var(--dur-fast);
+  }
+  .footer__socials a:hover {
+    background: var(--saffron);
+    color: var(--white);
+    transform: translateY(-2px);
+  }
+  .footer__socials .socicon { width: 20px; height: 20px; color: currentColor; }
+  .footer__bottom {
+    max-width: var(--max);
+    margin: var(--sp-xl) auto 0;
+    padding-top: var(--sp-md);
+    border-top: 1px solid rgba(244,236,216,0.10);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--sp-sm) var(--sp-md);
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: rgba(244,236,216,0.55);
+    letter-spacing: 0.04em;
+  }
+  .footer__hours { font-variant-numeric: tabular-nums; }
+  .footer__powered {
+    color: rgba(244,236,216,0.55);
+    transition: color var(--dur-fast);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .footer__powered:hover { color: var(--saffron); }
+  .footer__powered strong { color: rgba(244,236,216,0.82); font-weight: 500; }
+  @media (max-width: 820px) {
+    .footer__bottom {
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      gap: var(--sp-xs);
+    }
+  }
+
+  /* ────────────────────────────────────────────────────────────
+     SVG ICONS
+     ──────────────────────────────────────────────────────────── */
+  .icon { width: 1em; height: 1em; display: inline-block; vertical-align: -0.1em; }
+
+</style>
+</head>
+<body>
+
+  <!-- ─────────── NAV ─────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__mark">Kebab <span>Expressen</span></a>
+      <div class="nav__links">
+        <a href="#idag">Idag</a>
+        <a href="meny.html">Meny</a>
+        <a href="#om">Om oss</a>
+        <a href="#footer">Hitta hit</a>
+      </div>
+      <a href="bestall.html" class="nav__cta">Beställ</a>
+    </div>
+  </nav>
+
+  <!-- ─────────── HERO ─────────── -->
+  <section class="hero">
+    <div class="hero__top reveal">
+      <span class="hero__eyebrow">Borås · Torggatan 31</span>
+      <span class="hero__pill" id="status-pill"><span class="hero__pill-dot"></span> <span id="status-text">Öppet idag</span></span>
+    </div>
+
+    <div class="hero__body">
+      <div class="hero__left reveal reveal--d1">
+        <h1 class="hero__mark">
+          Kebab<br>
+          <span>Expressen</span>
+        </h1>
+        <p class="hero__tag">Kebab, kyckling och falafel — i bröd, på tallrik eller som rulle. Lagat färskt vid Torggatan, serverat innan din kompis hinner välja sås.</p>
+        <div class="hero__ctas">
+          <a href="bestall.html" class="btn btn--primary">
+            Beställ nu
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="meny.html" class="btn btn--dark">Se menyn</a>
+        </div>
+      </div>
+      <figure class="hero__photo reveal reveal--d2" aria-label="Kebab skärs från grillen — kökets vy.">
+        <video autoplay loop muted playsinline preload="metadata" poster="assets/ke1-poster.jpg" width="540" height="960">
+          <source src="assets/ke1-web.mp4" type="video/mp4">
+        </video>
+      </figure>
+    </div>
+
+    <div class="hero__bottom reveal reveal--d3">
+      <div class="hero__fact">
+        <span class="hero__fact-label">Sedan</span>
+        <span class="hero__fact-value">2024</span>
+      </div>
+      <div class="hero__fact">
+        <span class="hero__fact-label">Mitt på</span>
+        <span class="hero__fact-value">Torget <small>· Borås</small></span>
+      </div>
+      <div class="hero__fact">
+        <span class="hero__fact-label">Stänger</span>
+        <span class="hero__fact-value">23:59 <small>fre &amp; lör</small></span>
+      </div>
+      <div class="hero__fact">
+        <span class="hero__fact-label">Beställ via</span>
+        <span class="hero__fact-value">3 <small>kanaler</small></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── IDAG (today's signatures) ─────────── -->
+  <section class="idag" id="idag">
+    <div class="wrap">
+      <header class="idag__head">
+        <div class="idag__head-left reveal">
+          <span class="eyebrow">Idag · våra fyra signaturer</span>
+          <p class="section__lead">Fyra rätter som lämnar disken snabbast. Allt 129 kr — utom Hawaiirullen som är på erbjudande.</p>
+          <div class="idag__head-ctas">
+            <a href="meny.html" class="btn btn--dark">
+              Se hela menyn
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="bestall.html" class="btn btn--primary">
+              Beställ nu
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="idag__head-right reveal reveal--d1">
+          <h2 class="section__title">Det här beställer alla.</h2>
+        </div>
+      </header>
+
+      <div class="idag__rail">
+        <article class="idag__card reveal">
+          <figure class="idag__photo"><img src="assets/menu/kebab-med-pommes.jpg" alt="Kebab med pommes" loading="eager" fetchpriority="high" width="600" height="450"></figure>
+          <span class="idag__num">01</span>
+          <h3 class="idag__name">Kebab med Pommes</h3>
+          <p class="idag__desc">Kebab, pommes frites, mixsallad och kebabsås. Den som flest pekar på i kön.</p>
+          <div class="idag__price">
+            <span>129 kr</span>
+            <span class="idag__price-old">—</span>
+          </div>
+        </article>
+
+        <article class="idag__card reveal reveal--d1">
+          <figure class="idag__photo"><img src="assets/menu/kycklingrulle.jpg" alt="Kycklingrulle" loading="eager" fetchpriority="high" width="600" height="450"></figure>
+          <span class="idag__num">02</span>
+          <h3 class="idag__name">Kycklingrulle</h3>
+          <p class="idag__desc">Marinerad kyckling, mixsallad och vår sås — rullad i tunnbröd, lätt att gå med.</p>
+          <div class="idag__price">
+            <span>129 kr</span>
+            <span class="idag__price-old">—</span>
+          </div>
+        </article>
+
+        <article class="idag__card reveal reveal--d2">
+          <figure class="idag__photo"><img src="assets/menu/falafel-med-pommes.jpg" alt="Falafel med pommes" loading="eager" fetchpriority="high" width="600" height="450"></figure>
+          <span class="idag__num">03</span>
+          <h3 class="idag__name">Falafel med Pommes</h3>
+          <p class="idag__desc">Krispig falafel, pommes, mixsallad och kebabsås. Vegetarisk, men aldrig tråkig.</p>
+          <div class="idag__price">
+            <span>129 kr</span>
+            <span class="idag__price-old">—</span>
+          </div>
+        </article>
+
+        <article class="idag__card reveal reveal--d3">
+          <figure class="idag__photo"><img src="assets/menu/hawairulle.jpg" alt="Hawaiirulle" loading="eager" fetchpriority="high" width="600" height="450"></figure>
+          <span class="idag__num">04</span>
+          <h3 class="idag__name">Hawaiirulle</h3>
+          <p class="idag__desc">Kebab, mixsallad, ananas och kebabsås. Klassikern med en söt tvist.</p>
+          <div class="idag__price">
+            <span>123,20 kr</span>
+            <span class="idag__price-old">154 kr</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── OM ─────────── -->
+  <section class="om" id="om">
+    <div class="wrap">
+      <div class="om__grid">
+        <figure class="om__photo reveal">
+          <video autoplay loop muted playsinline preload="metadata" poster="assets/about-chef.webp" aria-label="Köket — kocken förbereder en kebab.">
+            <source src="assets/ke3.mp4" type="video/mp4">
+          </video>
+        </figure>
+
+        <div class="om__copy reveal reveal--d1">
+          <span class="eyebrow">Om oss</span>
+          <h2>Lagat här. <em>Idag. Av oss.</em></h2>
+          <p>Kebab Expressen öppnade på Torggatan 31 i centrala Borås 2024. Tanken är enkel: grilla kötten själva, hacka salladen på morgonen, blanda såserna i köket — och servera allt så snabbt att du hinner med bussen.</p>
+          <p>Vi gör fyra saker. Kebab, kyckling, falafel, och Hawaii-versionen för dig som vill ha ananas på allt. I bröd, på pommes, med ris eller som rulle — du bestämmer.</p>
+
+          <div class="om__principles">
+            <article class="om__principle">
+              <span class="om__principle-n">01</span>
+              <div class="om__principle-body">
+                <h3>Färskt varje morgon</h3>
+                <p>Vi grillar köttet, hackar salladen och blandar såserna här i köket. Inget mikrad, inget fryst, ingen genväg.</p>
+              </div>
+            </article>
+            <article class="om__principle">
+              <span class="om__principle-n">02</span>
+              <div class="om__principle-body">
+                <h3>Enkel meny — av princip</h3>
+                <p>Fyra rätter, fyra varianter. Sexton kombinationer du faktiskt har lust att äta — inte 80 du behöver scrolla igenom.</p>
+              </div>
+            </article>
+            <article class="om__principle">
+              <span class="om__principle-n">03</span>
+              <div class="om__principle-body">
+                <h3>Tre sätt — du väljer</h3>
+                <p>Foodora, UberEats eller ring och hämta direkt. Det som passar dig, passar oss.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── FOOTER ─────────── -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__col footer__col--brand">
+        <span class="footer__mark">Kebab <span>Expressen</span></span>
+        <p class="footer__tag">Snabb mat utan kompromisser. Kebab, kyckling och falafel mitt på Torget i Borås — sedan 2024.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Hitta hit</h3>
+        <a href="https://maps.google.com/?q=Torggatan+31+Borås" target="_blank" rel="noopener" class="footer__addr">Torggatan 31<br>503 30 Borås</a>
+        <a href="tel:+46760056731">0760-056 731</a>
+        <a href="https://maps.google.com/?q=Torggatan+31+Borås" target="_blank" rel="noopener">Visa på karta →</a>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Beställ</h3>
+        <a href="https://www.foodora.se/restaurant/qitg/kebab-expressen" target="_blank" rel="noopener">Foodora</a>
+        <a href="https://www.ubereats.com/se/store/kebab-expressen-boras/R3t-X2Q8WECnvtCTwlMraQ" target="_blank" rel="noopener">UberEats</a>
+        <a href="tel:+46760056731">Ring &amp; hämta</a>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Följ oss</h3>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/kebab.expressen/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg class="socicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://www.tiktok.com/@kebab.expressen" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg class="socicon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.6 5.82A4.27 4.27 0 0 1 14.95 3h-2.93v12.36c0 1.5-1.22 2.71-2.72 2.71a2.72 2.72 0 0 1-2.72-2.71 2.72 2.72 0 0 1 2.72-2.72c.3 0 .59.05.86.14V9.79a5.79 5.79 0 0 0-.86-.07 5.86 5.86 0 0 0-5.86 5.86A5.86 5.86 0 0 0 9.3 21.43a5.86 5.86 0 0 0 5.86-5.86V9.6a7.16 7.16 0 0 0 4.18 1.34V8.01a4.27 4.27 0 0 1-2.74-2.19z"/>
+            </svg>
+          </a>
+        </div>
+        <a href="https://www.instagram.com/kebab.expressen/" target="_blank" rel="noopener">@kebab.expressen</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 · Kebab Expressen · Sedan 2024</span>
+      <span class="footer__hours">Mån–Tor 11–21:45 · Fre–Lör 11–23:59 · Sön 12–21:45</span>
+      <a class="footer__powered" href="https://www.synsnumedia.se/" target="_blank" rel="noopener">Powered by <strong>SynsNu</strong></a>
+    </div>
+  </footer>
+
+  <script>
+    // Nav scroll state
+    (function() {
+      var nav = document.getElementById('nav');
+      var tick = function() { nav.classList.toggle('is-scrolled', window.scrollY > 8); };
+      tick(); window.addEventListener('scroll', tick, { passive: true });
+    })();
+
+    // Open/closed pill — schedule from Foodora
+    // weekday → [open, close] in 24h. JS getDay(): 0=Sun ... 6=Sat
+    (function() {
+      var schedule = {
+        1: [11, 21.75], // Mon
+        2: [11, 21.75],
+        3: [11, 21.75],
+        4: [11, 21.75], // Thu
+        5: [11, 23.99], // Fri
+        6: [11, 23.99], // Sat
+        0: [12, 21.75], // Sun
+      };
+      var now = new Date();
+      var hours = now.getHours() + now.getMinutes()/60;
+      var today = schedule[now.getDay()];
+      var isOpen = hours >= today[0] && hours < today[1];
+      var dot = document.querySelector('#status-pill .hero__pill-dot');
+      var text = document.getElementById('status-text');
+      if (!text) return;
+      if (isOpen) {
+        var closeH = Math.floor(today[1]);
+        var closeM = Math.round((today[1] - closeH) * 60);
+        var closeStr = String(closeH).padStart(2,'0') + ':' + String(closeM).padStart(2,'0');
+        text.textContent = 'Öppet nu till ' + closeStr;
+      } else {
+        // Find next opening
+        var nextDay = now.getDay();
+        for (var i=0;i<8;i++) {
+          nextDay = (nextDay+1) % 7;
+          if (schedule[nextDay]) break;
+        }
+        var nextOpenH = Math.floor(schedule[nextDay][0]);
+        text.textContent = 'Stängt nu — öppnar ' + String(nextOpenH).padStart(2,'0') + ':00';
+        if (dot) dot.style.background = 'var(--paprika)';
+        var pill = document.getElementById('status-pill');
+        if (pill) pill.style.background = 'var(--paprika)';
+      }
+    })();
+
+    // Reveal on intersection
+    (function() {
+      if (!('IntersectionObserver' in window)) {
+        document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('is-in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
