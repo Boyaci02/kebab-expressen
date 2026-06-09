@@ -1,0 +1,33 @@
+# Kebab Expressen
+
+## Beskrivning
+Kebab Expressen är en snabbmatsrestaurang mitt på Torget (Torggatan 31) i
+centrala Borås, öppen sedan 2024. Specialiteten är kebab, kyckling och falafel
+— serverat i bröd, på tallrik eller som rulle. Färskt grillat, snabbt serverat.
+
+## Adress & kontakt
+- Torggatan 31, 503 30 Borås
+- Telefon: 0760-056 731
+- Instagram: https://www.instagram.com/kebab.expressen/
+- TikTok: https://www.tiktok.com/@kebab.expressen
+
+## Öppettider
+- Måndag–Torsdag: 11:00–21:45
+- Fredag–Lördag: 11:00–23:59
+- Söndag: 12:00–21:45
+
+## Så beställer du
+- Direkt online via Qopla (avhämtning & leverans, inga mellanhänder, samma pris):
+  https://qopla.com/restaurant/kebab-expressen/qyZABKgyqM/order
+- Foodora (hemleverans i Borås)
+- UberEats (hemleverans)
+- Avhämtning på plats, Torggatan 31
+
+## Meny (urval)
+Kebab, kyckling och falafel i bröd, på tallrik eller som rulle. Rullar
+(inklusive Hawaiirulle), kombomenyer, pommes och såser. Full meny: /meny.html
+
+## Sidor
+- / — startsida
+- /meny.html — meny
+- /bestall.html — beställ
