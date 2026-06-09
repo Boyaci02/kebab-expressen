@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Beställ — Kebab Expressen Borås</title>
-<meta name="description" content="Beställ från Kebab Expressen i Borås. Tre sätt: Foodora, UberEats, eller ring direkt på 0760-056 731.">
+<meta name="description" content="Beställ från Kebab Expressen i Borås. Beställ direkt online via Qopla, eller via Foodora och UberEats.">
 <meta name="theme-color" content="#F26A00">
 
 <!-- Favicons -->
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="sv_SE">
 <meta property="og:url" content="https://kebabexpressen.se/bestall.html">
 <meta property="og:title" content="Beställ — Kebab Expressen Borås">
-<meta property="og:description" content="Tre sätt att beställa: Foodora, UberEats, eller ring och hämta direkt på 0760-056 731.">
+<meta property="og:description" content="Beställ direkt online via Qopla — avhämtning & leverans — eller via Foodora och UberEats.">
 <meta property="og:image" content="https://kebabexpressen.se/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -28,7 +28,7 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Beställ — Kebab Expressen Borås">
-<meta name="twitter:description" content="Foodora · UberEats · Ring & hämta. Du väljer.">
+<meta name="twitter:description" content="Beställ direkt online · Foodora · UberEats. Du väljer.">
 <meta name="twitter:image" content="https://kebabexpressen.se/assets/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -226,6 +226,7 @@
     align-items: center;
   }
   .opt__logo svg, .opt__logo img { height: 100%; width: auto; }
+  .opt__logo img { height: 30px; width: auto; max-width: 180px; object-fit: contain; }
   .opt__logo--phone {
     font-family: var(--font-display);
     font-size: 42px;
@@ -298,6 +299,8 @@
 
   .opt--phone { background: linear-gradient(180deg, #FFF6E6 0%, var(--bone-2) 100%); }
   .opt--phone:hover { border-color: var(--saffron); }
+  .opt--qopla { background: linear-gradient(180deg, #FFF6E6 0%, var(--bone-2) 100%); }
+  .opt--qopla:hover { border-color: var(--saffron); }
 
   /* Bottom strip */
   .strip {
@@ -476,13 +479,34 @@
   <section class="options">
     <div class="options__grid">
 
-      <!-- FOODORA -->
-      <a href="https://www.foodora.se/restaurant/qitg/kebab-expressen" target="_blank" rel="noopener" class="opt opt--foodora reveal">
+      <!-- QOPLA / BESTÄLL DIREKT ONLINE -->
+      <a href="https://qopla.com/restaurant/kebab-expressen/qyZABKgyqM/order" target="_blank" rel="noopener" class="opt opt--qopla reveal">
         <span class="opt__num">01</span>
         <div class="opt__logo" aria-hidden="true">
-          <svg viewBox="0 0 200 44" xmlns="http://www.w3.org/2000/svg">
-            <text x="0" y="34" font-family="'Hanken Grotesk', system-ui, sans-serif" font-weight="800" font-size="36" fill="#D70F64" letter-spacing="-0.02em">foodora</text>
+          <img src="assets/logos/qopla.svg" alt="" />
+        </div>
+        <h2 class="opt__name">Beställ direkt online</h2>
+        <p class="opt__sub">Avhämtning &amp; leverans · direkt från köket</p>
+        <p class="opt__desc">Beställ direkt från oss via Qopla — inga mellanhänder, inga extra avgifter. Välj avhämtning på Torggatan 31 eller leverans hem. Betala smidigt online.</p>
+        <div class="opt__meta">
+          <span class="opt__chip">Inga avgifter</span>
+          <span class="opt__chip">Avhämtning</span>
+          <span class="opt__chip">Leverans</span>
+        </div>
+        <span class="opt__cta">
+          Beställ på Qopla
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
           </svg>
+        </span>
+      </a>
+
+      <!-- FOODORA -->
+      <a href="https://www.foodora.se/restaurant/qitg/kebab-expressen" target="_blank" rel="noopener" class="opt opt--foodora reveal reveal--d1">
+        <span class="opt__num">02</span>
+        <div class="opt__logo" aria-hidden="true">
+          <img src="assets/logos/foodora.svg" alt="" />
         </div>
         <h2 class="opt__name">Beställ via Foodora</h2>
         <p class="opt__sub">Levereras hem · 20–40 min</p>
@@ -502,13 +526,10 @@
       </a>
 
       <!-- UBEREATS -->
-      <a href="https://www.ubereats.com/se/store/kebab-expressen-boras/R3t-X2Q8WECnvtCTwlMraQ" target="_blank" rel="noopener" class="opt opt--uber reveal reveal--d1">
-        <span class="opt__num">02</span>
+      <a href="https://www.ubereats.com/se/store/kebab-expressen-boras/R3t-X2Q8WECnvtCTwlMraQ" target="_blank" rel="noopener" class="opt opt--uber reveal reveal--d2">
+        <span class="opt__num">03</span>
         <div class="opt__logo" aria-hidden="true">
-          <svg viewBox="0 0 200 44" xmlns="http://www.w3.org/2000/svg">
-            <text x="0" y="34" font-family="'Hanken Grotesk', system-ui, sans-serif" font-weight="800" font-size="36" fill="#1F1A16" letter-spacing="-0.04em">Uber</text>
-            <text x="100" y="34" font-family="'Hanken Grotesk', system-ui, sans-serif" font-weight="400" font-size="36" fill="#06C167" letter-spacing="-0.04em">Eats</text>
-          </svg>
+          <img src="assets/logos/ubereats.svg" alt="" />
         </div>
         <h2 class="opt__name">Beställ via UberEats</h2>
         <p class="opt__sub">Levereras hem · 25–45 min</p>
@@ -523,26 +544,6 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="5" y1="12" x2="19" y2="12"/>
             <polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </span>
-      </a>
-
-      <!-- PHONE / PICKUP -->
-      <a href="tel:+46760056731" class="opt opt--phone reveal reveal--d2">
-        <span class="opt__num">03</span>
-        <div class="opt__logo opt__logo--phone" aria-hidden="true">0760</div>
-        <h2 class="opt__name">Ring &amp; hämta</h2>
-        <p class="opt__sub">Avhämtning · 10–15 min</p>
-        <p class="opt__desc">Ring oss direkt och hämta på Torggatan 31. Inga avgifter, inget mellanled, samma pris. Klart när du kommer.</p>
-        <div class="opt__meta">
-          <span class="opt__chip">Inga avgifter</span>
-          <span class="opt__chip">Snabbast</span>
-          <span class="opt__chip">Avhämtning</span>
-        </div>
-        <span class="opt__cta">
-          Ring 0760-056 731
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/>
           </svg>
         </span>
       </a>
